@@ -26,7 +26,7 @@ ipscan-bin riseup-vpn-git session-desktop-bin \
 bazaar \
 anydesk-bin megasync \
 tutanota-desktop proton-mail \
-brew-git flatseal gearlever zoom droidcam webcamoid peazip anki pcsx2 proton-vpn-gtk-app libx11-mr293 duckstation zapzap \ visual-studio-code-bin slack-desktop teamviewer anydesk-bin
+brew-git flatseal gearlever zoom droidcam webcamoid peazip anki pcsx2 proton-vpn-gtk-app libx11-mr293 duckstation zapzap \ visual-studio-code-bin slack-desktop teamviewer anydesk-bin \ github-desktop-bin
 
 
 sudo pacman -S --needed htop iotop iftop hdparm mlocate traceroute tree \
